@@ -2,6 +2,10 @@
 
 A premium, framework-free HTML template built for express delivery and logistics companies. Speed-branded identity with an orange-and-navy palette, lightning bolt motif, and animated micro-interactions that reinforce the "fastest delivery" positioning.
 
+## 📸 Screenshot
+
+![Homepage Preview](screenshot.png)
+
 ## Pages
 
 | Page | File | Purpose |
